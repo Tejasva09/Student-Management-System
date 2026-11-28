@@ -73,7 +73,7 @@ Configure the database connection in `application.properties` with your MySQL cr
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/Tejasva09/Student-Management-System.git
+https://github.com/Tejasva09/Student-Management-System.git
 ```
 
 2. Open the project in IntelliJ IDEA.
@@ -117,7 +117,6 @@ Through this project, I gained practical experience in:
 **Name:** Tejasva  
 **Course:** B.Tech – Computer Science and Engineering  
 **Project:** Enterprise Java Laboratory  
-**Academic Year:** 2026–2027
 
 ## Conclusion
 
